@@ -14,6 +14,10 @@ The project involves data cleaning, data preparation, exploratory analysis, KPI 
 
 ![Netflix Content Analytics Dashboard](images/Netflix_Content_Analytics.png)
 
+
+![Netflix Content Analytics Dashboard](images/Pivot_Tables.png)
+
+
 ## Key Performance Indicators
 
 | KPI | Value |
